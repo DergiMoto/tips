@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/Total"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:text="Total"
+        android:textSize="25sp"
+        app:layout_constraintStart_toStartOf="@+id/Tip"
+        app:layout_constraintTop_toBottomOf="@+id/Tip" />
+
+    <TextView
+        android:id="@+id/base"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Base Price"
+        android:textSize="25sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.15"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.120000005" />
+
+    <EditText
+        android:id="@+id/basePrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:ems="10"
+        android:inputType="numberDecimal"
+        android:textSize="25sp"
+        app:layout_constraintBottom_toBottomOf="@+id/base"
+        app:layout_constraintStart_toEndOf="@+id/base" />
+
+    <SeekBar
+        android:id="@+id/bar"
+        android:layout_width="221dp"
+        android:layout_height="33dp"
+        android:layout_marginTop="30dp"
+        android:max="100"
+        app:layout_constraintStart_toEndOf="@+id/base"
+        app:layout_constraintTop_toBottomOf="@+id/basePrice" />
+
+    <TextView
+        android:id="@+id/Tip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="150dp"
+        android:text="Tip"
+        android:textSize="25sp"
+        app:layout_constraintStart_toStartOf="@+id/base"
+        app:layout_constraintTop_toBottomOf="@+id/base" />
+
+    <EditText
+        android:id="@+id/percentNum"
+        android:layout_width="44dp"
+        android:layout_height="39dp"
+        android:ems="10"
+        android:inputType="number"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="@+id/bar"
+        app:layout_constraintEnd_toStartOf="@+id/bar"
+        app:layout_constraintStart_toStartOf="@+id/base"
+        app:layout_constraintTop_toTopOf="@+id/bar" />
+
+    <TextView
+        android:id="@+id/tipNum"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="25sp"
+        app:layout_constraintBottom_toBottomOf="@+id/Tip"
+        app:layout_constraintStart_toStartOf="@+id/totalNum" />
+
+    <TextView
+        android:id="@+id/totalNum"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:textSize="25sp"
+        app:layout_constraintBottom_toBottomOf="@+id/Total"
+        app:layout_constraintStart_toEndOf="@+id/Total" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
